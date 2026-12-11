@@ -33,35 +33,43 @@ $totalPendapatan = mysqli_fetch_assoc($queryPendapatan)['total'] ?? 0;
     <title>Dashboard Cinema Ticket</title>
 
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"href="/sistem_tiket_bioskop/style.css?v=3">
-<style>
-body {
-    background: #f3eafa !important;
-}
 
-h1 {
-    color: purple !important;
-}
-</style>
-.quick-menu {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin: 20px 0;
-}
+    <style>
+        body {
+            background: #f3eafa;
+        }
 
-.quick-menu a {
-    background: purple;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-}
+        h1 {
+            color: purple;
+        }
 
-.quick-menu a:hover {
-    background: #5e239d;
-}
+        .quick-access {
+            margin-top: 30px;
+        }
+
+        .quick-menu {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .quick-menu a {
+            display: inline-block;
+            background: purple;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .quick-menu a:hover {
+            background: #5e239d;
+            transform: translateY(-2px);
+        }
+    </style>
 </head>
 
 <body>
@@ -113,7 +121,6 @@ h1 {
     </div>
 
     <h2 class="section-title">Ringkasan Data</h2>
-    <h2 class="section-title">Ringkasan Data</h2>
 
     <div class="cards">
 
@@ -140,18 +147,19 @@ h1 {
             <p>Total Pendapatan</p>
             <h2>Rp <?= number_format($totalPendapatan, 0, ',', '.') ?></h2>
         </div>
-        <div class="quick-access">
 
-    <h2>Akses Cepat</h2>
-
-    <div class="quick-menu">
-        <a href="film.php">🎬 Kelola Film</a>
-        <a href="jadwal.php">🗓️ Kelola Jadwal</a>
-        <a href="pemesanan.php">🎟️ Pesan Tiket</a>
-        <a href="riwayat.php">📋 Lihat Riwayat</a>
     </div>
 
-</div>
+    <div class="quick-access">
+
+        <h2 class="section-title">Akses Cepat</h2>
+
+        <div class="quick-menu">
+            <a href="film.php">🎬 Kelola Film</a>
+            <a href="jadwal.php">🗓️ Kelola Jadwal</a>
+            <a href="pemesanan.php">🎟️ Pesan Tiket</a>
+            <a href="riwayat.php">📋 Lihat Riwayat</a>
+        </div>
 
     </div>
 
